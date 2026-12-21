@@ -1,34 +1,29 @@
 <div align="center">
 
-<br/>
 
-<!-- 头像：GitHub 会过滤 style 属性，圆角用 wsrv.nl 的 mask=circle 实现 -->
-<img src="https://wsrv.nl/?url=https://github.com/csq66666666.png&w=240&h=240&fit=cover&mask=circle" width="104" alt="avatar" />
-
-<br/><br/>
 
 <!-- 大标题 + 副标题 -->
 <h1>陈世权</h1>
 <h3>Robotics · Control Engineering</h3>
-<sub>重庆邮电大学 控制工程硕士 &nbsp;·&nbsp; 重庆，中国</sub>
+重庆邮电大学 控制工程硕士 &nbsp;·&nbsp; 重庆，中国
 
-<br/><br/>
+<br/>
 
 <!-- 打字机：只作为一行安静的点缀 -->
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=18&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=460&height=30&lines=Building+robots+that+move+with+intent.;ROS+%C2%B7+Python+%C2%B7+C%2B%2B+%C2%B7+Embedded." alt="tagline" />
 
-<br/><br/>
+<br/>
 
 <!-- 链接：类似苹果的 “了解更多 ›” -->
 <a href="https://github.com/csq66666666"><b>GitHub ›</b></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:3211986038@qq.com"><b>联系我 ›</b></a>
 
-<br/><br/>
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=30363D" width="60%" alt="" />
 
-<br/>
+<h3>技术栈 · Toolkit</h3>
 
 <!-- 技术栈：胶囊徽章，浅灰底，统一风格 -->
 <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" />
@@ -38,11 +33,11 @@
 <img src="https://img.shields.io/badge/Ubuntu-161B22?style=flat-square&logo=ubuntu&logoColor=58A6FF" alt="Ubuntu" />
 <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=58A6FF" alt="Git" />
 
-<br/><br/>
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=30363D" width="60%" alt="" />
 
-<br/><br/>
+<h3>GitHub · Activity</h3>
 
 <!-- 数据卡片：深浅主题各一套，避免浅色模式下文字看不清 -->
 <picture>
